@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\Users\\\\igor\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\Scripts\\\\streamlit.exe\" run:*)",
+      "Bash(find c:UsersigorDesktopAPPS02_tehnicki_izvestaj -type f -name *.toml -o -name *.env -o -name secrets*)",
+      "Bash(pip install:*)",
+      "Bash(pip show:*)",
+      "Bash(\"C:/Users/igor/AppData/Local/Programs/Python/Python313/python.exe\" -c \"from google import genai; print\\(''OK'', genai.__version__\\)\")",
+      "Bash(\"C:/Users/igor/AppData/Local/Programs/Python/Python313/python.exe\" -m py_compile \"c:/Users/igor/Desktop/APPS/02_tehnicki_izvestaj/app.py\")",
+      "Bash(\"C:/Users/igor/AppData/Local/Programs/Python/Python313/python.exe\" -m py_compile \"c:/Users/igor/Desktop/APPS/02_tehnicki_izvestaj/ai_engine.py\")",
+      "Bash(py -3.13 -c \"from template_builder import create_template; create_template\\(''template_test.docx''\\); print\\(''OK''\\)\")",
+      "Bash(py -3.10 -c \"from template_builder import create_template; create_template\\(''template_test.docx''\\); print\\(''OK''\\)\")",
+      "Read(//c/Users/igor/.claude/projects/c--Users-igor-Desktop-APPS-02-tehnicki-izvestaj 2>/dev/**)",
+      "Read(//c/Users/igor/Desktop/APPS/01_analiza_tovari/**)",
+      "Bash(start cmd:*)",
+      "Bash(taskkill /F /IM python.exe)",
+      "Bash(taskkill /F /IM streamlit.exe)",
+      "Bash(del /s /q \"C:\\\\Users\\\\igor\\\\Desktop\\\\APPS\\\\01_analiza_tovari\\\\__pycache__\\\\app*.pyc\")",
+      "Bash(del /s /q \"C:\\\\Users\\\\igor\\\\Desktop\\\\APPS\\\\02_tehnicki_izvestaj\\\\__pycache__\\\\app*.pyc\")",
+      "Read(//c/Users/igor/Desktop/APPS/**)",
+      "Bash(curl -s http://localhost:5050/)",
+      "Bash(taskkill /F /PID 16240 /PID 9240 /PID 28236 /PID 20988 /PID 19188 /PID 9040 /PID 21652 /PID 20352 /PID 8828)",
+      "Bash(taskkill //F //PID 16240 //PID 9240 //PID 28236 //PID 20988 //PID 19188 //PID 9040 //PID 21652 //PID 20352 //PID 8828)",
+      "Bash(taskkill //F //IM python.exe)",
+      "Bash(curl -s -o nul -w \"%{http_code}\" http://localhost:5050/)",
+      "Bash(curl -s http://localhost:5050/materials)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\igor\\Desktop\\APPS\\01_analiza_tovari"
+    ]
+  }
+}

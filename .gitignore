@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+*.db
+*.sqlite3
+
+# Secrets
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Build artifacts
+=0.7.0
+_click_comp/
+
+# Word docs (generated output)
+test_output.docx
+
+# OS
+.DS_Store
+Thumbs.db
